@@ -44,11 +44,28 @@ export function Article() {
             <div className="panel-body"><div className="panel-title">{post.title}</div></div>
           </div>}
       <div className="article-body">
-        {post.body.split(/\n\s*\n/).map((para, i) =>
-          para.startsWith('## ')
-            ? <h2 key={i}>{para.slice(3)}</h2>
-            : <p key={i}>{para}</p>,
-        )}
+        {post.body.split(/\n\s*\n/).flatMap((block, i) => {
+          const lines = block.split('\n').map((l) => l.trim()).filter(Boolean);
+          const out = [];
+          let para: string[] = [];
+          const flush = () => {
+            if (para.length) {
+              out.push(<p key={`${i}-p${out.length}`}>{para.join(' ')}</p>);
+              para = [];
+            }
+          };
+          for (const line of lines) {
+            const heading = line.match(/^#{1,3}\s+(.*)$/);
+            if (heading) {
+              flush();
+              out.push(<h2 key={`${i}-h${out.length}`}>{heading[1]}</h2>);
+            } else {
+              para.push(line);
+            }
+          }
+          flush();
+          return out;
+        })}
       </div>
       <div className="card cta-card">
         <h3>Want a website like the ones in my portfolio?</h3>
