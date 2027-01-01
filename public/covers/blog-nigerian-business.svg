@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="BUSINESS WEBSITES">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d2f22"/><stop offset="1" stop-color="#1d6a4a"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f7f1e3"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.28"/></filter>
+</defs>
+<rect width="1200" height="750" fill="url(#bg)"/>
+<circle cx="1050" cy="80" r="210" fill="#ffffff" opacity="0.10"/><circle cx="90" cy="690" r="240" fill="#ffffff" opacity="0.08"/>
+<circle cx="1010" cy="650" r="90" fill="#f2b33d" opacity="0.35"/><circle cx="150" cy="110" r="46" fill="#f2b33d" opacity="0.45"/>
+<g filter="url(#sh)"><rect x="190" y="92" width="820" height="566" rx="34" fill="url(#card)"/></g>
+<path d="M190 126a34 34 0 0 1 34-34h752a34 34 0 0 1 34 34v38H190z" fill="#10251d"/>
+<circle cx="240" cy="128" r="10" fill="#e4572e"/><circle cx="276" cy="128" r="10" fill="#f2b33d"/><circle cx="312" cy="128" r="10" fill="#2ea36b"/>
+<rect x="380" y="112" width="440" height="32" rx="16" fill="#ffffff" opacity="0.16"/>
+<text x="600" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#f7f1e3">BUSINESS WEBSITES</text>
+
+<path d="M320 330h560l-34-92H354z" fill="#123d2c"/><g><path d="M320 330a56 42 0 0 0 112 0a56 42 0 0 0 112 0a56 42 0 0 0 112 0a56 42 0 0 0 112 0a56 42 0 0 0 112 0" fill="#f2b33d"/></g>
+<rect x="350" y="360" width="500" height="260" fill="#fff7e8"/><rect x="390" y="405" width="190" height="150" rx="12" fill="#bfe3ff"/><rect x="640" y="405" width="150" height="215" rx="12" fill="#6b3a1e"/><circle cx="760" cy="515" r="10" fill="#f2b33d"/>
+<rect x="430" y="205" width="340" height="58" rx="29" fill="#fff"/><text x="600" y="243" text-anchor="middle" font-family="Arial" font-size="26" font-weight="900" fill="#123d2c">OPEN ONLINE</text>
+<circle cx="845" cy="470" r="52" fill="#2ea36b"/><text x="845" y="486" text-anchor="middle" font-size="44" fill="#fff">✓</text>
+</svg>

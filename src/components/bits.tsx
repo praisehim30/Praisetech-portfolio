@@ -2,22 +2,23 @@ import { Link } from 'react-router-dom';
 import type { Pkg, Post, Project } from '../lib/types';
 import { naira } from '../lib/seed';
 import { useStore } from '../lib/store';
+import { postCover, projectCover } from '../lib/covers';
 
 export function ProjectVisual({ p, tall }: { p: Project; tall?: boolean }) {
-  if (p.image_url) {
+  const src = projectCover(p);
+  if (src) {
     return (
       <div className={'visual' + (tall ? ' tall' : '')}>
-        <img src={p.image_url} alt={p.title} loading="lazy" />
+        <img src={src} alt={p.title} loading="lazy" />
       </div>
     );
   }
   return (
     <div className={'visual panel' + (tall ? ' tall' : '')} style={{ background: p.accent }}>
-      <div className="browser-bar"><span /><span /><span /></div>
-      <div className="panel-body">
+      <div className="panel-body center">
+        <div className="panel-mark">{p.title.charAt(0)}</div>
         <div className="panel-kicker">{p.category}</div>
         <div className="panel-title">{p.title}</div>
-        <div className="panel-lines"><i /><i /><i /></div>
       </div>
     </div>
   );
@@ -79,13 +80,15 @@ export function PackageCard({ pkg }: { pkg: Pkg }) {
 }
 
 export function PostCard({ post }: { post: Post }) {
+  const src = postCover(post);
   return (
     <article className="card post-card">
-      {post.cover_url ? (
-        <div className="visual"><img src={post.cover_url} alt={post.title} loading="lazy" /></div>
+      {src ? (
+        <div className="visual"><img src={src} alt={post.title} loading="lazy" /></div>
       ) : (
         <div className="visual panel" style={{ background: post.accent }}>
-          <div className="panel-body">
+          <div className="panel-body center">
+            <div className="panel-mark">{post.title.charAt(0)}</div>
             <div className="panel-kicker">{post.category}</div>
             <div className="panel-title small">{post.title}</div>
           </div>
@@ -100,7 +103,7 @@ export function PostCard({ post }: { post: Post }) {
         </div>
         <h3>{post.title}</h3>
         <p>{post.excerpt}</p>
-        <Link className="btn small ghost" to={`/blog/${post.slug}`}>Read article</Link>
+        <Link className="btn small ghost card-cta" to={`/blog/${post.slug}`}>Read article</Link>
       </div>
     </article>
   );

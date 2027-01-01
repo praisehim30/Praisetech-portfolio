@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { useStore } from '../lib/store';
 import { PostCard, SectionHead } from '../components/bits';
+import { postCover } from '../lib/covers';
 
 export function Blog() {
   const { posts } = useStore();
@@ -37,8 +38,8 @@ export function Article() {
       </div>
       <h1>{post.title}</h1>
       <p className="lead">{post.excerpt}</p>
-      {post.cover_url
-        ? <img className="article-cover" src={post.cover_url} alt={post.title} />
+      {postCover(post)
+        ? <img className="article-cover" src={postCover(post)} alt={post.title} />
         : <div className="article-cover panel" style={{ background: post.accent }}>
             <div className="panel-body"><div className="panel-title">{post.title}</div></div>
           </div>}

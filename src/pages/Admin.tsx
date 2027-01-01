@@ -15,7 +15,7 @@ const FIELDS: Record<string, Field[]> = {
     { key: 'tags', label: 'Tags (comma separated)' },
     { key: 'status', label: 'Status', type: 'select', options: ['Live', 'Demo'] },
     { key: 'link_url', label: 'Live link (leave empty = Request a demo)' },
-    { key: 'image_url', label: 'Picture', type: 'image', hint: 'Upload or paste an image URL. Empty = designed panel.' },
+    { key: 'image_url', label: 'Picture', type: 'image', hint: 'Upload or paste an image URL. Empty = designed cover.' },
     { key: 'accent', label: 'Panel colour (hex)' },
     { key: 'featured', label: 'Featured on homepage', type: 'checkbox' },
     { key: 'published', label: 'Published', type: 'checkbox' },
