@@ -1,25 +1,25 @@
-// Designed cover artwork for the seeded projects and articles.
+// Real homepage screenshots for the seeded projects and articles.
 // Live content comes from Supabase, where most image_url / cover_url fields
 // are empty, so the frontend falls back to these covers by id / slug.
 // An image uploaded later in the backend always takes precedence, except
 // the old /coffee-demo.jpg default, which was badly cropped in cards.
 export const projectCovers: Record<string, string> = {
-  'praisetech-coffee': '/covers/praisetech-coffee.svg',
-  'praisetech-solar': '/covers/praisetech-solar.svg',
-  'property-platform': '/covers/property-platform.svg',
-  'ember-palm': '/covers/ember-palm.svg',
-  'praisetech-museum': '/covers/praisetech-museum.svg',
-  'edumesh-ai': '/covers/edumesh-ai.svg',
-  'website-intake': '/covers/website-intake.svg',
-  'student-mental-health': '/covers/student-mental-health.svg',
-  'maharashtra-vehicles': '/covers/maharashtra-vehicles.svg',
-  'brand-design': '/covers/brand-design.svg',
+  'praisetech-coffee': '/covers/praisetech-coffee.jpg',
+  'praisetech-solar': '/covers/praisetech-solar.jpg',
+  'property-platform': '/covers/property-platform.jpg',
+  'ember-palm': '/covers/ember-palm.jpg',
+  'praisetech-museum': '/covers/praisetech-museum.jpg',
+  'edumesh-ai': '/covers/edumesh-ai.jpg',
+  'website-intake': '/covers/website-intake.jpg',
+  'student-mental-health': '/covers/student-mental-health.jpg',
+  'maharashtra-vehicles': '/covers/maharashtra-vehicles.jpg',
+  'brand-design': '/covers/brand-design.jpg',
 };
 
 export const postCovers: Record<string, string> = {
-  'why-every-nigerian-business-needs-a-website': '/covers/blog-nigerian-business.svg',
-  'what-a-solar-company-website-should-have': '/covers/blog-solar-website.svg',
-  'how-i-built-a-3d-coffee-shop-website': '/covers/blog-3d-coffee.svg',
+  'why-every-nigerian-business-needs-a-website': '/covers/blog-nigerian-business.jpg',
+  'what-a-solar-company-website-should-have': '/covers/blog-solar-website.jpg',
+  'how-i-built-a-3d-coffee-shop-website': '/covers/blog-3d-coffee.jpg',
 };
 
 const OLD_DEFAULT = '/coffee-demo.jpg';
