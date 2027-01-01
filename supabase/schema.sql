@@ -165,3 +165,14 @@ begin
       t, t);
   end loop;
 end $$;
+
+-- Data API grants (required since Supabase stopped exposing new public
+-- tables automatically in late 2026; RLS policies above still apply).
+grant select on public.projects, public.posts, public.packages,
+  public.services, public.tools, public.testimonials, public.settings
+  to anon;
+grant insert on public.orders to anon;
+grant select, insert, update, delete on public.projects, public.posts,
+  public.packages, public.services, public.tools, public.testimonials,
+  public.orders, public.settings
+  to authenticated;
